@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1016">
+  <title>海克斯大乱斗 · 一图流</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="recommend.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell nav">
+      <div class="brand"><img src="mark.svg" alt="" width="35" height="39"><h1>海克斯大乱斗 <span>一图流</span></h1></div>
+      <div class="switch" role="group" aria-label="游戏内名称">
+        <button data-server="tw" aria-pressed="true">台服</button>
+        <button data-server="cn" aria-pressed="false">国服</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <aside id="picker" aria-label="选择英雄">
+      <div class="searchbar">
+        <div class="field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="7.5"/><path d="m16.4 16.4 5.1 5.1"/></svg>
+          <input id="query" type="search" placeholder="搜英雄、别称或英文名" aria-label="搜索英雄、别称或英文名" spellcheck="false" autocomplete="off" autocapitalize="off" enterkeyhint="search">
+          <kbd>/</kbd>
+          <button id="clear" hidden aria-label="清空搜索"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+        </div>
+        <button id="browse" aria-label="打开英雄列表" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/></svg>英雄</button>
+        <button id="cancel">取消</button>
+      </div>
+      <div id="roles" role="group" aria-label="分路筛选"></div>
+      <div id="scroll">
+        <div id="grid" aria-label="英雄头像"></div>
+        <div id="empty" hidden><p>没有匹配的英雄</p><button>清除筛选</button></div>
+      </div>
+    </aside>
+    <section id="guide" aria-label="英雄一图流" aria-live="polite"></section>
+  </main>
+</body>
+</html>
